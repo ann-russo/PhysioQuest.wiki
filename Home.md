@@ -11,5 +11,9 @@ Besprechung mit Georg und anschließendes Überarbeiten der Requirements. Wir ha
 Wir haben noch einmal kurz die Kommentare von Meike besprochen und sind noch auf ein paar Kleinigkeiten gekommen die wir genauer spezifiziert haben. Danach haben wir eine Zeiteinteilung in T-Shirt Größen gemacht. Es hat sich dabei rausgestellt das wir hier auch noch einige Uneinigkeiten gehabt haben, deswegen haben wir verdeckt abgestimmt und bei größerer Uneinigkeit nochmal den Punkt genau durchgesprochen. Christoph und Anastasiya hatten dabei echt gute Ideen und konnten das Projekt echt gut weiterbringen. Am Ende haben wir nun echt schon einen guten Überblick über die App und wollen uns noch einmal mit Meike absprechen um die letzten Weich zu stellen.
 
 # Diary 4
-## 20.4
+## 17.4
 Leider hat Christoph das Semester unerwartet nicht geschafft. Deswegen müssen wir nun die Requirements etwas abändern damit es für zwei Leute die Neulinge in der Sprache Kotlin sind, realistisch ist, es rechtzeitig umzusetzen. Wir überlegen nun welche Requirements um geschoben werden und setzen einmal das Projekt auf um mit der Basis Implementierung beginnen zu können.
+
+# Diary 4
+## 21.4
+Heute Haben wir die Requirements neu eigeteilt und unser Projekt übertragen. Danach haben wir begonnen die Tickets zu erstellen und das Dokument + die Zeit Aufteilung neu zu schreiben. Nun warten wir noch auf das Ok und konzentrieren uns bis dahin auf die bevorstehenden Abgaben und die Prüfung in MAD 
