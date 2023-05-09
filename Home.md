@@ -14,6 +14,11 @@ Wir haben noch einmal kurz die Kommentare von Meike besprochen und sind noch auf
 ## 17.4
 Leider hat Christoph das Semester unerwartet nicht geschafft. Deswegen müssen wir nun die Requirements etwas abändern damit es für zwei Leute die Neulinge in der Sprache Kotlin sind, realistisch ist, es rechtzeitig umzusetzen. Wir überlegen nun welche Requirements um geschoben werden und setzen einmal das Projekt auf um mit der Basis Implementierung beginnen zu können.
 
-# Diary 4
+# Diary 5
 ## 21.4
 Heute Haben wir die Requirements neu eigeteilt und unser Projekt übertragen. Danach haben wir begonnen die Tickets zu erstellen und das Dokument + die Zeit Aufteilung neu zu schreiben. Nun warten wir noch auf das Ok und konzentrieren uns bis dahin auf die bevorstehenden Abgaben und die Prüfung in MAD 
+
+# Diary 6
+## 9.05
+Die neuen Requirements bekamen das OK. Dementsprechend wurde mit dem Grundgerüst der App begonnen. Das Projekt wurde in Firebase angelegt und es gibt auch schon eine Registrierungs-Möglichkeit welche zusätzlich schon auf FH Campus Wien Mail Adressen beschränkt ist. Nach der Registration kann sich der User auch einloggen. Danach zeigt das UI den Lernmodus und den Duellmodus an. Wobei aber mal nur der Lernmodus mit 5 Beispielfragen gespielt werden kann. Bei Auswahl einer Antwort wird dem User auch angezeigt ob die Antwort richtig oder Falsch war. Am Ende gibt es dann einen Basic Info Screen wo angezeigt wird wieviel Fragen von den 5 richtig beantwortet wurden.
+Als nächstes wollen wir mal 100 Fragen von unserem Stakeholder importieren und dem User bei einer Auswahl von einer falschen Antwort, die richtige farblich anzeigen lassen.
