@@ -22,3 +22,11 @@ Heute Haben wir die Requirements neu eigeteilt und unser Projekt übertragen. Da
 ## 9.05
 Die neuen Requirements bekamen das OK. Dementsprechend wurde mit dem Grundgerüst der App begonnen. Das Projekt wurde in Firebase angelegt und es gibt auch schon eine Registrierungs-Möglichkeit welche zusätzlich schon auf FH Campus Wien Mail Adressen beschränkt ist. Nach der Registration kann sich der User auch einloggen. Danach zeigt das UI den Lernmodus und den Duellmodus an. Wobei aber mal nur der Lernmodus mit 5 Beispielfragen gespielt werden kann. Bei Auswahl einer Antwort wird dem User auch angezeigt ob die Antwort richtig oder Falsch war. Am Ende gibt es dann einen Basic Info Screen wo angezeigt wird wieviel Fragen von den 5 richtig beantwortet wurden.
 Als nächstes wollen wir mal 100 Fragen von unserem Stakeholder importieren und dem User bei einer Auswahl von einer falschen Antwort, die richtige farblich anzeigen lassen.
+
+# Diary 7
+## 17.05
+Wir diskutieren momentan über die Länge der Antworten, was Design und User technisch am besten ist. Anstatt die 4 Antwortmöglichkeiten wie auf einem Würfel anzuzeigen haben wir die Idee, die Antworten untereinander und der Länge hin anzuzeigen. Allerdings sind manche Fragen trotzdem zu lange. Es würde noch eine Möglichkeit geben zu Scrollen, was aber auch technisch wieder Probleme beim auswählen der Frage bereitet. Momentan diskutieren wir hier noch an einer Lösung. Anbei zwei Beispiele der Umsetzung mit Kurzer Frage und langer Frage.
+![Bild1](https://github.com/ann-russo/PhysioQuest/assets/92109778/b5f55e08-8905-4c4d-8afa-7b7a8dfdeb07)
+![Bild2](https://github.com/ann-russo/PhysioQuest/assets/92109778/d7d93583-c9d4-4bfe-b9d9-e3d17dc208e0)
+
+Bezüglich der Fragen Importieren neigen wir jetzt dazu eine Webapp zu bauen welche die Fragen auf Firebase hochlädt.
