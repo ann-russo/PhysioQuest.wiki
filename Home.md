@@ -31,3 +31,7 @@ Wir diskutieren momentan über die Länge der Antworten, was Design und User tec
 ![Bild2](https://github.com/ann-russo/PhysioQuest/assets/92109778/d7d93583-c9d4-4bfe-b9d9-e3d17dc208e0)
 
 Bezüglich der Fragen Importieren neigen wir jetzt dazu eine Webapp zu bauen welche die Fragen auf Firebase hochlädt.
+
+# Diary 8
+## 22.05
+Wir haben jetzt das Design des Lernmodus geändert um längere Antworten zu ermöglichen. Des Weiteren können jetzt auch multiple Choice Fragen gestellt werden. Die Web App womit Fragen im CSV Format hochgeladen werden können, wurde heute auch noch funktionsfähig fertig gemacht. Die Web App wurde in ca 3 - 4 Stunden fertig.
