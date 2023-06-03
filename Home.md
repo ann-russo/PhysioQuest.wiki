@@ -44,9 +44,8 @@ Durch das Hinzufügen von Multiple Choice Fragen ist allerdings unser Bewertungs
 Sonst Planen wir noch kleine Verbesserungen um Einstellungen in der App vorzunehmen, wie das Einstellen von Darkmode, Hell oder wie System, oder das ändern von Profileinstellungen.
 Wir recherchieren auch schon sehr fleißig um die Mammut Aufgabe des Duellmodus anzugehen. Dies wird noch einige Herausforderungen bringen.
 
-Aktuelle Bilder: 
+Aktuelle Bilder:
+
 ![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/debefa08-3ff1-498b-90fc-56ba8be6cb79)
 ![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/b8a66212-59f4-4302-a65b-35eeb4b772a8)
-
-
 ![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/eee6ce74-b6ff-44c1-8cf5-dea79bd6114a)
