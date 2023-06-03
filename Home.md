@@ -35,3 +35,18 @@ Bezüglich der Fragen Importieren neigen wir jetzt dazu eine Webapp zu bauen wel
 # Diary 8
 ## 22.05
 Wir haben jetzt das Design des Lernmodus geändert um längere Antworten zu ermöglichen. Des Weiteren können jetzt auch multiple Choice Fragen gestellt werden. Die Web App womit Fragen im CSV Format hochgeladen werden können, wurde heute auch noch funktionsfähig fertig gemacht. Die Web App wurde in ca 3 - 4 Stunden fertig.
+
+# Diary 9
+## 03.06
+Diese Woche gab es wieder einige Verbesserungen und Änderungen. Wir haben die ersten 50 Fragen mit der Web App richtig auf unsere Datenbank laden können.
+Außerdem wurde im Lernmodus die Auswahl der Kategorien ermöglicht und das der User jederzeit während des Lernmodus auf den Home Bildschirm der App gelangen kann. Auch das löschen des Accounts ist jetzt möglich. Somit sind zum jetzigen Status unsere MUSTS erfüllt. 
+Durch das Hinzufügen von Multiple Choice Fragen ist allerdings unser Bewertungssystem nicht mehr korrekt da nun bei Beantwortung mehrerer richtigen Fragen über 1000% angezeigt werden. Somit muss dies neu überarbeitet werden. Des weiteren müssen wir noch eine Registrierbestätigung einbauen damit die E-Mail verifiziert werden kann.
+Sonst Planen wir noch kleine Verbesserungen um Einstellungen in der App vorzunehmen, wie das Einstellen von Darkmode, Hell oder wie System, oder das ändern von Profileinstellungen.
+Wir recherchieren auch schon sehr fleißig um die Mammut Aufgabe des Duellmodus anzugehen. Dies wird noch einige Herausforderungen bringen.
+
+Aktuelle Bilder: 
+![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/debefa08-3ff1-498b-90fc-56ba8be6cb79)
+![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/b8a66212-59f4-4302-a65b-35eeb4b772a8)
+
+
+![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/eee6ce74-b6ff-44c1-8cf5-dea79bd6114a)
