@@ -49,3 +49,11 @@ Aktuelle Bilder:
 ![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/debefa08-3ff1-498b-90fc-56ba8be6cb79)
 ![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/b8a66212-59f4-4302-a65b-35eeb4b772a8)
 ![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/eee6ce74-b6ff-44c1-8cf5-dea79bd6114a)
+
+# Diary 10
+## 13.06
+Der Startschuss für den Duellmodus ist gefallen und es gibt einige Fortschritte:
+Unter anderem gibt es in Firebase eine Collection in der User gespeichert werden damit aus diesen ein Random User ausgewählt werden kann. Dabei wird auch kontrolliert ob man nicht selbst ausgewählt wurde. Nach der Auswahl des Users, werden 15 Random Fragen unabhängig der Kategorien ausgewählt. Diese werden mit Bezug auf dieser Duell Runde gespeichert. 
+Als nächstes ist geplant, dass wenn der Gegenspieler  den Duellmodus startet, dieser die selben Fragen bekommt. Außerdem sollen beide Spieler das Ergebnis sehen wenn die Runde beendet wurde.
+Auch wie die Benachrichtigung funktionieren soll zu diesem Bezug ist noch Fragezeichen.
+Projektmäßig ist diese Woche leider auch zeitlich problematisch da nächste Woche eine schwere Prüfung ansteht und es auch einige Abgaben gibt die noch erledigt werden müssen. Durch den jetzigen Fortschritt haben wir aber die Schienen gut gelegt sodass wir genau wissen, wo nach Prüfung weitergearbeitet werden muss.
