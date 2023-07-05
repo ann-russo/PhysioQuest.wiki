@@ -57,3 +57,11 @@ Unter anderem gibt es in Firebase eine Collection in der User gespeichert werden
 Als nächstes ist geplant, dass wenn der Gegenspieler  den Duellmodus startet, dieser die selben Fragen bekommt. Außerdem sollen beide Spieler das Ergebnis sehen wenn die Runde beendet wurde.
 Auch wie die Benachrichtigung funktionieren soll zu diesem Bezug ist noch Fragezeichen.
 Projektmäßig ist diese Woche leider auch zeitlich problematisch da nächste Woche eine schwere Prüfung ansteht und es auch einige Abgaben gibt die noch erledigt werden müssen. Durch den jetzigen Fortschritt haben wir aber die Schienen gut gelegt sodass wir genau wissen, wo nach Prüfung weitergearbeitet werden muss.
+
+# Diary 11
+## 05.07
+Heute haben wir besprochen wie die App an die erste Testgruppe gelangt. Bei der Recherche haben wir bemerkt das es auf Google kostenpflichtig wäre, deswegen haben wir auch alternativen wie über USB oder Github in Betracht bezogen. Das werden wir dann aber noch genauer nach der Abgabe besprechen.
+Beim herzeigen des Fragen Uploads war bemerkbar, das es für den Endnutzer vielleicht noch etwas zu kompliziert ist und noch einige Fehler Absicherungen geben könnte. Da unser Fokus aber auf der mobile App ist, ist dieser Punkt noch aufschiebbar, ist aber definitiv nicht zu vernachlässigen.
+App technisch vielen uns jetzt einige kleine dennoch wichtige Punkte auf, wie dass es eine Passwort-Vergessen-Funktion geben sollte. 
+Der Duellmodus ist auch immer noch ein harter brocken da es hier sehr viele Fehlfunktionen abzufangen gibt. Wie wenn ein User nicht zurück spielt, gegen wie viele User gespielt werden kann oder wenn ein User seinen Account während eines laufenden Duells löscht. Genauso sind die Benachrichtigungen und andere Features einzubauen.
+Mit den ganzen Kleinigkeiten die während den Arbeitssessions und Recherchen auffallen, muss man doch immer wieder etwas umplanen oder den Code umschreiben was ab und zu, zu einem längeren Abend führt.
