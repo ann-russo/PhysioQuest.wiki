@@ -65,3 +65,12 @@ Beim herzeigen des Fragen Uploads war bemerkbar, das es für den Endnutzer viell
 App technisch vielen uns jetzt einige kleine dennoch wichtige Punkte auf, wie dass es eine Passwort-Vergessen-Funktion geben sollte. 
 Der Duellmodus ist auch immer noch ein harter brocken da es hier sehr viele Fehlfunktionen abzufangen gibt. Wie wenn ein User nicht zurück spielt, gegen wie viele User gespielt werden kann oder wenn ein User seinen Account während eines laufenden Duells löscht. Genauso sind die Benachrichtigungen und andere Features einzubauen.
 Mit den ganzen Kleinigkeiten die während den Arbeitssessions und Recherchen auffallen, muss man doch immer wieder etwas umplanen oder den Code umschreiben was ab und zu, zu einem längeren Abend führt.
+
+# Diary 11
+## 10.07
+Nun am letzten Tag haben wir eine funktionsfähige Version des Duellmodus implementieren können. Diese Mammutaufgabe war wie von uns erwartet der schwierigste Teil. Nachdem wir es geschafft haben dieselbe Fragegruppe beiden Teilnehmern zu stellen, mussten wir es auch schaffen, das die Ergebnisse gespeichert werden wenn ein Spieler seine Fragen beantwortet. 
+Auch ein XP System haben wir releasen können. Nun kann man sich von Level 1 hocharbeiten und sich so motivieren besser zu werden.
+![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/57be12ff-f1dc-43ee-84d5-918b63711c54)
+![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/72bc2638-3df4-4ba7-99c3-9a6bbc9193ca)
+![image](https://github.com/ann-russo/PhysioQuest/assets/92109778/0a3535bb-f411-416c-bdb8-0871597b078f)
+
